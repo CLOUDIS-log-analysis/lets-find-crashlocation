@@ -10,7 +10,7 @@ Docker 컨테이너에서 실행 중인 서버가 크래시했을 때, 코어와
 
 ## 사용법
 ```bash
-git clone <이 저장소> ~/crashrepo
+git clone https://github.com/CLOUDIS-log-analysis/lets-find-crashlocation ~/crashrepo
 
 cd <재현 폴더>                                   # docker-compose.yml 이 있는 폴더
 cp ~/crashrepo/crash.env.example crash.env        # SERVICE, EXE 등 채우기
