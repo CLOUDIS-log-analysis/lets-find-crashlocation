@@ -89,7 +89,6 @@ cat <<EOF
 설정 완료: $CASE ($SERVICE 실행 중)
   수집할 로그       : 컨테이너 stdout${LOG:+ + $DIR/$LOG}
   크래시가 나면     : $R/crashlocation.sh $DIR
-  서버 종료         : $DC down
 EOF
 if [ "$PREV" != "$PATTERN" ]; then
   echo "  core_pattern 복구: sudo sysctl -w kernel.core_pattern='$PREV'"
