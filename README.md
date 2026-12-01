@@ -49,7 +49,7 @@ crashrepo/                 이 저장소 (수정하지 않고 사용)
 |---|---|---|
 | `SERVICE` | O | 크래시 나는 서비스 이름 (`docker compose config --services`) |
 | `EXE` | O | 컨테이너 안 실행 파일 절대 경로 |
-| `CASE` | | 이미지 태그 이름 (기본: 재현 폴더 이름) |
+| `CASE` | O | 이미지 태그 이름 (기본: 재현 폴더 이름) |
 | `COMPOSE` | | compose 파일 이름 (기본: `docker-compose.yml`) |
 | `LOG` | | 파일 로그 경로 (재현 폴더 기준). stdout 로그를 쓰는 SW는 생략 |
 | `REPO_FIX` | | 빌드 로그에 SW 저장소 404 가 날 때만 |
